@@ -160,6 +160,7 @@ git push -u origin <branch>
 
 Always assign the PR/MR to the current user.
 On GitLab, get the username first with `glab api user | jq -r .username`.
+Without triage rights on the repository (e.g. a PR from a fork), the assignment fails after the PR/MR is created and the command exits non-zero: the PR/MR exists, do not retry the creation, report that it is unassigned and continue.
 
 **Create (new PR/MR):**
 
