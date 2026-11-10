@@ -158,19 +158,32 @@ git push -u origin <branch>
 
 ### 8. Create or update the PR/MR
 
+Always assign the PR/MR to the current user.
+On GitLab, get the username first with `glab api user | jq -r .username`.
+
 **Create (new PR/MR):**
 
-- GitHub: `gh pr create --title "<title>" --body "<body>"`
-- GitLab: `glab mr create --title "<title>" --description "<body>"`
+- GitHub: `gh pr create --title "<title>" --body "<body>" --assignee @me`
+- GitLab: `glab mr create --title "<title>" --description "<body>" --assignee <username>`
 
 Add `--draft` if the user asked for a draft.
 
 **Update (existing PR/MR):**
 
-- GitHub: `gh pr edit --title "<title>" --body "<body>"`
-- GitLab: `glab mr update --title "<title>" --description "<body>"`
+- GitHub: `gh pr edit --title "<title>" --body "<body>" --add-assignee @me`
+- GitLab: `glab mr update --title "<title>" --description "<body>" --assignee +<username>`
 
 Pass `<body>` via a heredoc, never a literal `"..."` string.
 Write each paragraph as a single unwrapped line — do not hard-wrap prose at ~80 characters like a text editor would; let Markdown soft-wrap it.
+
+### 9. Assign linked issues
+
+For each issue linked in the description (`Closes #NN`, `Fixes #NN`, `Refs #NN`, …), also assign it to the current user:
+
+- GitHub: `gh issue edit <NN> --add-assignee @me`
+- GitLab: `glab issue update <NN> --assignee +<username>`
+
+For an issue in another repository (`owner/repo#NN`), add `-R owner/repo`.
+If an assignment fails (no permission on the issue's repository), report it and continue.
 
 Show the PR/MR URL when done.
