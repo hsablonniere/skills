@@ -23,5 +23,6 @@ npx skills add hsablonniere/skills -a claude-code -a codex
 | [herdr-worktree](skills/herdr-worktree/) | Create git worktrees inside the project and open them as Herdr spaces |
 | [interview](skills/interview/) | Deep Q&A to explore and clarify an idea |
 | [issue](skills/issue/) | Create issues focused on the problem, not the solution |
+| [markdown-preview](skills/markdown-preview/) | Show a markdown draft in a live preview pane beside the agent, inside Herdr |
 | [paper-review](skills/paper-review/) | Conversational code review in a markdown file you annotate and the agent acts on |
 | [pull-request](skills/pull-request/) | Create Pull Requests / Merge Requests |
