@@ -1,6 +1,6 @@
 ---
 name: herdr-worktree
-description: Create git worktrees inside their project (<repo>/.worktrees/<branch>) and open them as Herdr spaces, or move existing worktrees there (for example from ~/.herdr/worktrees). Use when the user asks for a new worktree, a branch to work on in parallel, a space for a PR or a branch, or to move, tidy or relocate worktrees. Typical phrasing: "crée un worktree pour feat-x", "ouvre la PR 1329 dans un worktree", "déplace mes worktrees dans le projet".
+description: 'Create git worktrees inside their project (<repo>/.worktrees/<branch>) and open them as Herdr spaces, or move existing worktrees there (for example from ~/.herdr/worktrees). Use when the user asks for a new worktree, a branch to work on in parallel, a space for a PR or a branch, or to move, tidy or relocate worktrees. Typical phrasing: "crée un worktree pour feat-x", "ouvre la PR 1329 dans un worktree", "déplace mes worktrees dans le projet".'
 ---
 
 # Worktrees inside the project
